@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Panel Médico</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-success">
+  <div class="container-fluid">
+    <span class="navbar-brand">
+      <i class="bi bi-person-badge"></i> Panel Médico
+    </span>
+  </div>
+</nav>
+
+<div class="container mt-5">
+
+  <div class="card shadow-lg p-4 formulario">
+
+    <h4 class="mb-3">Pacientes Asignados</h4>
+
+    <ul id="listaPacientes" class="list-group mb-4"></ul>
+
+    <h5><i class="bi bi-prescription"></i> Receta Médica</h5>
+
+    <textarea id="receta" class="form-control mb-3" placeholder="Ej: Tomar 1 tableta cada 8 horas..."></textarea>
+
+    <button class="btn btn-success w-100" onclick="guardarReceta()">
+      Guardar Receta
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
